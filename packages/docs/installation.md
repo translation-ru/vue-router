@@ -2,7 +2,7 @@
 
 <VueMasteryLogoLink></VueMasteryLogoLink>
 
-## Пакетные менеджеры %{#Package-managers}%
+## Пакетные менеджеры %{#package-managers}%
 
 Если у вас уже есть проект, использующий менеджер пакетов JavaScript, вы можете установить Vue Router из реестра npm:
 
@@ -22,10 +22,6 @@ pnpm add vue-router
 
 ```bash [bun]
 bun add vue-router
-```
-
-```bash [deno]
-deno add vue-router
 ```
 
 :::
@@ -70,7 +66,7 @@ Vue Router поддерживает как сборки в формате **_ES-
 
 Каждая сборка поставляется в версиях для разработки и для продакшена. Версии для разработки значительно больше по размеру, но содержат дополнительный код для облегчения отладки. В названиях продакшен-версий присутствует `.prod`.
 
-### Использование ES-модулей %{#using ES modules}%
+### Использование ES-модулей %{#using-ES-modules}%
 
 ```html-vue
 <script type="importmap">
